@@ -50,6 +50,9 @@ http://localhost:5173
 
 ---
 
+Deploy
+Produção: https://desafio-frontend-acert-na-telha.vercel.app
+
 
 
 
